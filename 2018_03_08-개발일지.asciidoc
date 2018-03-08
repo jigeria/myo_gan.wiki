@@ -1,0 +1,8 @@
+### 2018_03_08 개발일지
+
+* 개발일지는 꾸준히 작성하고 Github Wiki에 올릴 것 이다.
+* 쉽게 해결하지 못할 것 같은 난제를 만났다.
+
+## 난제
+
+* MYO에서의 센싱된 데이터 값은 MYO Market에서 다운받았다. 'MYO Data Capture'란 타이틀로 올라온 게시글이다. [링크](https://market.myo.com/app/55009793e4b02e27fd3abe79/myo-data-capture)
