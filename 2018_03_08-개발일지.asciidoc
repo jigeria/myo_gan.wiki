@@ -6,4 +6,5 @@
 ## 난제
 
 * MYO에서의 센싱된 데이터 값은 MYO Market에서 다운받았다. 'MYO Data Capture'란 타이틀로 올라온 게시글이다.
-* [MYO 공식 홈페이지](https://www.myo.com/)
+* [소스코드 다운받은 링크](https://market.myo.com/app/55009793e4b02e27fd3abe79/myo-data-capture)
+* 위 게시글에서 올린 코드를 이용해 MYO의 센서값을 csv파일로부터 읽어들인다. 하지만 문제점은 
