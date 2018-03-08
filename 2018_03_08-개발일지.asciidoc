@@ -6,4 +6,4 @@
 ## 난제
 
 * MYO에서의 센싱된 데이터 값은 MYO Market에서 다운받았다. 'MYO Data Capture'란 타이틀로 올라온 게시글이다.
-*[MYO 공식 홈페이지](https://www.myo.com/)
+* [MYO 공식 홈페이지](https://www.myo.com/)
